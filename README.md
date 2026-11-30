@@ -38,6 +38,7 @@ The dataset contains 3,900 customer records with the following attributes:
 * Subscription Status
 * Previous Purchases
 * Frequency of Purchases
+  
 This dataset enables behavioral, demographic, and transactional analysis.
 
 
