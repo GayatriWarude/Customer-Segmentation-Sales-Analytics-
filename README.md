@@ -65,15 +65,15 @@ This dataset enables behavioral, demographic, and transactional analysis.
 * Bar Charts (Category Sales)
 * Seasonal Spend Analysis
 * Geographic Heatmap (Location-wise spend)
-*Age vs Card Spend trend analysis
+* Age vs Card Spend trend analysis
 
 ### 3️⃣ Discount Impact Analysis
 #### Calculated:
 
-Discount Rate per category
-Average Review Rating
-Discount Average Lift (Impact on Sales)
-Discount Flag Logic (Continue/Stop Discounting)
+* Discount Rate per category
+* Average Review Rating
+* Discount Average Lift (Impact on Sales)
+* Discount Flag Logic (Continue/Stop Discounting)
 
 #### 🔎 Key Finding:
 
