@@ -10,6 +10,7 @@ This project analyzes U.S. shopping trend data (3,900+ customer records) to:
   
 The goal was to transform raw transactional data into strategic business insights using Python-based analytics.
 
+
 ## 🎯 Problem Statement
 Retail businesses often apply discounts without understanding their actual impact on sales performance and profitability.
 
