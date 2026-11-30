@@ -131,25 +131,25 @@ Customers were segmented into three groups based on spending behavior:
 
 ## 🖥 Dashboard Development
 ### 📸 Dashboard Preview
-[Customer_segmentation1.png](C:\Users\Admin\Documents\ExcelR\DA Project\Customer Segmentation & Sales Analytics\Customer_segmentation1.png)
+[Customer_segmentation](Customer_segmentation1.png)
 
 #### Figure 1: Discount Optimization Dashboard
 
 Highlights discount lift by category and provides actionable recommendations.
 
-[Customer_segmentation2.png](C:\Users\Admin\Documents\ExcelR\DA Project\Customer Segmentation & Sales Analytics\Customer_segmentation2.png)
+[Customer_segmentation](Customer_segmentation2.png)
 
 #### Figure 2: Card Spending Analysis Dashboard
 
 Shows spending trends by age, season, and location with interactive filters.
 
-[Customer_segmentation3.png](C:\Users\Admin\Documents\ExcelR\DA Project\Customer Segmentation & Sales Analytics\Customer_segmentation3.png)
+[Customer_segmentation](Customer_segmentation3.png)
 
 #### Figure 3 Customer Segmentation Dashboard
 
 Displays cluster distribution, average spend, seasonal analysis, and gender breakdown to identify high-value customers.
 
-[Customer_segmentation4.png](C:\Users\Admin\Documents\ExcelR\DA Project\Customer Segmentation & Sales Analytics\Customer_segmentation4.png)
+[Customer_segmentation](Customer_segmentation4.png)
 
 #### Figure 4: Detail Dashboard Report
 
