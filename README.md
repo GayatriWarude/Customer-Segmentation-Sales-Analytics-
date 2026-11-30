@@ -1,11 +1,13 @@
-# Power BI Customer_Segmentation_Analysis Project
+# Power BI Customer Segmentation & Sales Analytics
+
 ## 📌 Project Overview
 This project analyzes U.S. shopping trend data (3,900+ customer records) to:
 
-Identify product categories where discounts should be applied
-Analyze card spending behavior across age groups, seasons, and locations
-Segment customers into distinct clusters
-Generate data-driven marketing recommendations
+* Identify product categories where discounts should be applied
+* Analyze card spending behavior across age groups, seasons, and locations
+* Segment customers into distinct clusters
+* Generate data-driven marketing recommendations
+  
 The goal was to transform raw transactional data into strategic business insights using Python-based analytics.
 
 ## 🎯 Problem Statement
