@@ -46,7 +46,7 @@ This dataset enables behavioral, demographic, and transactional analysis.
 
 ### 1️⃣ Data Cleaning & Preparation
 * Checked missing values and data types
-*Converted categorical variables where required
+* Converted categorical variables where required
 * Aggregated transactional metrics
 * Created calculated metrics (Discount %, Avg Rating, Discount Lift)
   
